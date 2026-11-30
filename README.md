@@ -1,4 +1,4 @@
-# Portainer Stack Architecture & Tailscale Runbook
+# CI/CD local git portable environment
 
 Overview and operational notes for the self-hosted **authentik**, **Gitea**, **Gitea Actions Runner**, and **Leantime** stack deployed via Portainer on a Tailscale-connected host.
 
