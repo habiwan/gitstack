@@ -1,6 +1,8 @@
 # CI/CD local git portable environment
 
 Overview and operational notes for the self-hosted **authentik**, **Gitea**, **Gitea Actions Runner**, and **Leantime** stack deployed via Portainer on a Tailscale-connected host.
+NOTE: This is fully operational on a Raspberry Pi 5 right now, hence the gitea choice, GitLab was giving me trouble with CPU architecture... apparently since September 17, 2026 (gitlab 19.4.11-ce.0) GitLab now publishes official linux/arm64 Docker images... 
+Even with native linux/arm64 container images available, running the full Omnibus GitLab stack on ARM64 hardware—like a Raspberry Pi or an ARM single-board/homelab node—still has notable memory and I/O demands, so for me it was not worthwhile as I run lots of portainer docker stacks like this project-management stack on my pi and still got room for more!
 
 *(Note: Full `docker-compose.yml` and `.env` definitions live alongside this file in the repository and are omitted here.)*
 
