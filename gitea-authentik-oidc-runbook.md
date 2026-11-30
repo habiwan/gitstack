@@ -13,6 +13,17 @@ Complete working configuration for OpenID Connect (OIDC) login and seamless post
 
 ---
 
+## Prerequisites:
+
+* **tailscale** running on the host with the following funnel (if external access to gitea is desired, otherwise they can all be tailscale serve rules):
+'''bash
+tailscale funnel --bg --https=443 3000
+tailscale serve --bg --https=9000 9000
+tailscale serve --bg --https=8082 8082
+'''
+
+NOTE: Ensure these are NOT running before the stack starts. Create systemd services that check so these get properly started and stopped after starting and stopping the stack... (or do it manually, if you do not, the stack will fail to start)
+
 ## 1. Login Configuration (OIDC Authorization)
 
 ### authentik: OAuth2/OpenID Connect Provider (`gitea`)
