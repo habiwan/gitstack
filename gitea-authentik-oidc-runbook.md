@@ -22,7 +22,7 @@ tailscale serve --bg --https=9000 9000
 tailscale serve --bg --https=8082 8082
 ```
 * The funnel is only optional if external access to gitea is desired, otherwise they can all be tailscale serve rules
-* NOTE: Ensure these are NOT running before the stack starts. Create systemd services that check so these get properly started and stopped after starting and stopping the stack... (or do it manually, if you do not, the stack will fail to start)
+* **NOTE:** Ensure these are NOT running before the stack starts. As seen in my `toolstack` repo, create systemd services that check so these get properly started and stopped after starting and stopping the stack... (or do it manually, if you do not, the stack will fail to start)
 
 ## 1. Login Configuration (OIDC Authorization)
 
